@@ -1,6 +1,3 @@
-# source /usr/share/cachyos-zsh-config/cachyos-config.zsh
-# Initial configuration
-
 # # Enable profiler
 # zmodload zsh/zprof
 

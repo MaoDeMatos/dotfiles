@@ -40,4 +40,3 @@ alias cls='clear'
 # Load local configs/overrides
 local_config_path="$HOME/.config/zsh/local.zsh"
 [[ -f $local_config_path ]] && source $local_config_path
-
